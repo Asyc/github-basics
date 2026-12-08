@@ -12,4 +12,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print Triggering Event
-        run: echo "Event that started the run: ${{ github.event_name }}"
+        run: |
+          echo "Event that started the run: ${{ github.event_name }}"
