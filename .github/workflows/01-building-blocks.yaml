@@ -1,0 +1,22 @@
+name: 01 - Building Blocks
+
+on: push
+
+jobs:
+  echo-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello
+        run: echo "Hello, world!"
+
+  echo-goodbye:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail Step
+        run: |
+          echo "I will pass"
+          exit 0
+      - name: Print Goodbye
+        run: echo "Goodbye!"
+
+# changed from 1 -> 0 to pass and changed I will fail -> I will pass
