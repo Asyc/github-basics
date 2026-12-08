@@ -1,6 +1,6 @@
 name: 03 - Workflow Runners
 
-on: push
+on: workflow_dispatch
 
 jobs:
   ubuntu-job:
@@ -11,7 +11,7 @@ jobs:
   windows-job:
     runs-on: windows-latest
     steps:
-      - run: echo "Runner OS: $RUNNER_OS"
+      - run: echo "Runner OS: $env:RUNNER_OS"
 
   macos-job:
     runs-on: macos-latest
